@@ -14,7 +14,7 @@ Pada data validasi, model terbaik adalah *baseline* 100 epoch dengan **mAP50 0,7
 | Iwan Sahudi Pratama | 6002261004 |
 | Ridhotul Noval | 6002261002 |
 
-Dosen pengampu: Pak Budi
+Dosen pengampu: Dr. Budi Setiyono, S.Si., M.T.
 
 ## Isi Repositori
 
